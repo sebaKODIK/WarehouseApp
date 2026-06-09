@@ -1,0 +1,255 @@
+﻿@page
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Складская система</title>
+    <style>
+            *{margin:0;padding:0;box-sizing:border-box}
+            body{font-family:'Segoe UI',sans-serif;background:#667eea;min-height:100vh}
+            .login-container{display:flex;justify-content:center;align-items:center;min-height:100vh}
+            .login-card{background:#fff;padding:40px;border-radius:20px;width:350px;text-align:center}
+            .login-card h1{color:#667eea;margin-bottom:10px}
+            .login-card input{width:100%;padding:12px;margin:10px 0;border:1px solid #ddd;border-radius:8px}
+            .login-card button{width:100%;padding:12px;background:#667eea;color:#fff;border:none;border-radius:8px;cursor:pointer}
+            .app-container{display:none;max-width:1400px;margin:0 auto;padding:20px}
+            .header{background:#fff;border-radius:15px;padding:20px;margin-bottom:20px;display:flex;justify-content:space-between}
+            .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:20px}
+            .stat-card{background:#fff;padding:20px;border-radius:15px;text-align:center;cursor:pointer}
+            .stat-card .value{font-size:28px;font-weight:bold;color:#667eea}
+            .tabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+            .tab-btn{padding:12px 24px;background:#fff;border:none;border-radius:10px;cursor:pointer}
+            .tab-btn.active{background:#667eea;color:#fff}
+            .panel{background:#fff;border-radius:15px;padding:25px;display:none}
+            .panel.active{display:block}
+            .scan-input{display:flex;gap:15px;margin-bottom:20px}
+            .scan-input input{flex:1;padding:15px;border:2px solid #ddd;border-radius:10px}
+            .btn-primary{background:#28a745;color:#fff;border:none;padding:12px 30px;border-radius:10px;cursor:pointer}
+            .btn-secondary{background:#17a2b8;color:#fff;border:none;padding:12px 30px;border-radius:10px;cursor:pointer}
+            .product-card{border:1px solid #ddd;border-radius:10px;padding:15px;margin:10px 0}
+            .toast-message{position:fixed;bottom:30px;right:30px;padding:15px 25px;border-radius:10px;color:#fff;z-index:1000}
+            .toast-success{background:#28a745}
+            .toast-error{background:#dc3545}
+    </style>
+</head>
+<body>
+
+    <!-- ЭКРАН ВХОДА -->
+    <div id="loginContainer" class="login-container">
+        <div class="login-card">
+            <h1>Складская система</h1>
+            <p>Автоматизация работы склада</p>
+            <input type="text" id="loginInput" placeholder="Логин" value="admin">
+            <input type="password" id="passwordInput" placeholder="Пароль" value="Admin123!">
+            <button onclick="login()">Войти</button>
+            <div id="loginError" style="color:red;margin-top:10px"></div>
+        </div>
+    </div>
+
+    <!-- ОСНОВНОЙ ИНТЕРФЕЙС -->
+    <div id="appContainer" class="app-container">
+        <div class="header">
+            <h1>Управление складом</h1>
+            <div>
+                <span id="currentUserName"></span>
+                <button onclick="logout()">Выход</button>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card"><h3>Товаров</h3><div class="value" id="statTotalProducts">-</div></div>
+            <div class="stat-card"><h3>Единиц</h3><div class="value" id="statTotalItems">-</div></div>
+            <div class="stat-card"><h3>Критич.</h3><div class="value" id="statLowStock">-</div></div>
+            <div class="stat-card"><h3>Стоимость</h3><div class="value" id="statTotalValue">-</div></div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('receipt')">Прием</button>
+            <button class="tab-btn" onclick="showTab('shipping')">Отгрузка</button>
+            <button class="tab-btn" onclick="showTab('products')">Товары</button>
+            <button class="tab-btn" onclick="showTab('history')">История</button>
+        </div>
+
+        <div id="receiptPanel" class="panel active">
+            <h2>Прием товара</h2>
+            <div class="scan-input">
+                <input type="text" id="receiptBarcode" placeholder="Штрих-код">
+                <button class="btn-primary" onclick="receiveGoods()">Принять</button>
+            </div>
+            <div>Кол-во: <input type="number" id="receiptQuantity" value="1"></div>
+        </div>
+
+        <div id="shippingPanel" class="panel">
+            <h2>Отгрузка товара</h2>
+            <select id="shippingProduct"></select>
+            <input type="number" id="shippingQuantity" placeholder="Количество">
+            <button class="btn-secondary" onclick="shipGoods()">Отгрузить</button>
+        </div>
+
+        <div id="productsPanel" class="panel">
+            <h2>Товары</h2>
+            <div id="productsList"></div>
+        </div>
+
+        <div id="historyPanel" class="panel">
+            <h2>История</h2>
+            <div id="transactionsList"></div>
+        </div>
+    </div>
+
+    <div id="toastMessage" class="toast-message" style="display:none"></div>
+
+    <script>
+            let token = localStorage.getItem('token') || '';
+            let currentUser = null;
+            let allProducts = [];
+
+            function showToast(msg, type) {
+                let toast = document.getElementById('toastMessage');
+                toast.textContent = msg;
+                toast.className = 'toast-message toast-' + type;
+                toast.style.display = 'block';
+                setTimeout(() => toast.style.display = 'none', 3000);
+            }
+
+            async function login() {
+                let username = document.getElementById('loginInput').value;
+                let password = document.getElementById('passwordInput').value;
+                try {
+                    let resp = await fetch('/api/auth/login', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ username, password })
+                    });
+                    let data = await resp.json();
+                    if (resp.ok && data.success) {
+                        token = data.token;
+                        currentUser = data.user;
+                        localStorage.setItem('token', token);
+                        document.getElementById('loginContainer').style.display = 'none';
+                        document.getElementById('appContainer').style.display = 'block';
+                        document.getElementById('currentUserName').innerHTML = currentUser.fullName || currentUser.username;
+                        loadAllData();
+                        showToast('Добро пожаловать!', 'success');
+                    } else {
+                        document.getElementById('loginError').innerHTML = data.message || 'Ошибка входа';
+                    }
+                } catch(e) {
+                    document.getElementById('loginError').innerHTML = 'Ошибка подключения';
+                }
+            }
+
+            function logout() {
+                token = '';
+                localStorage.removeItem('token');
+                document.getElementById('loginContainer').style.display = 'flex';
+                document.getElementById('appContainer').style.display = 'none';
+            }
+
+            async function loadAllData() {
+                await loadStats();
+                await loadProducts();
+                await loadHistory();
+            }
+
+            async function loadStats() {
+                try {
+                    let resp = await fetch('/api/warehouse/stats', { headers: { 'Authorization': 'Bearer ' + token } });
+                    if (resp.ok) {
+                        let stats = await resp.json();
+                        document.getElementById('statTotalProducts').innerText = stats.totalProducts || 0;
+                        document.getElementById('statTotalItems').innerText = stats.totalItems || 0;
+                        document.getElementById('statLowStock').innerText = stats.lowStockCount || 0;
+                        document.getElementById('statTotalValue').innerText = Math.round(stats.totalValue || 0).toLocaleString();
+                    }
+                } catch(e) { console.error(e); }
+            }
+
+            async function loadProducts() {
+                try {
+                    let resp = await fetch('/api/warehouse/products', { headers: { 'Authorization': 'Bearer ' + token } });
+                    if (resp.ok) {
+                        allProducts = await resp.json();
+                        let container = document.getElementById('productsList');
+                        container.innerHTML = allProducts.map(p => `<div class="product-card"><b>${p.name}</b><br>Артикул: ${p.sku}<br>Штрих-код: ${p.barcode}<br>Цена: ${p.price} руб.<br>Остаток: ${p.quantity} шт.</div>`).join('');
+                        let select = document.getElementById('shippingProduct');
+                        select.innerHTML = '<option value="">Выберите товар</option>' + allProducts.map(p => `<option value="${p.id}">${p.name} (${p.quantity} шт.)</option>`).join('');
+                    }
+                } catch(e) { console.error(e); }
+            }
+
+            async function loadHistory() {
+                try {
+                    let resp = await fetch('/api/warehouse/transactions', { headers: { 'Authorization': 'Bearer ' + token } });
+                    if (resp.ok) {
+                        let transactions = await resp.json();
+                        let container = document.getElementById('transactionsList');
+                        container.innerHTML = '<table border="1" cellpadding="8"><tr><th>Дата</th><th>Товар</th><th>Тип</th><th>Кол-во</th></tr>' +
+                            transactions.map(t => `<tr><td>${new Date(t.date).toLocaleString()}</td><td>${t.productName}</td><td>${t.type}</td><td>${t.quantity}</td></tr>`).join('') + '</table>';
+                    }
+                } catch(e) { console.error(e); }
+            }
+
+            async function receiveGoods() {
+                let barcode = document.getElementById('receiptBarcode').value;
+                let quantity = parseInt(document.getElementById('receiptQuantity').value);
+                if (!barcode) { showToast('Введите штрих-код', 'error'); return; }
+                try {
+                    let resp = await fetch('/api/warehouse/receipt', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
+                        body: JSON.stringify({ barcode, quantity, price: 0 })
+                    });
+                    let data = await resp.json();
+                    if (resp.ok && data.success) {
+                        showToast(data.message, 'success');
+                        document.getElementById('receiptBarcode').value = '';
+                        await loadAllData();
+                    } else {
+                        showToast(data.message || 'Ошибка', 'error');
+                    }
+                } catch(e) { showToast('Ошибка', 'error'); }
+            }
+
+            async function shipGoods() {
+                let productId = document.getElementById('shippingProduct').value;
+                let quantity = parseInt(document.getElementById('shippingQuantity').value);
+                if (!productId) { showToast('Выберите товар', 'error'); return; }
+                try {
+                    let resp = await fetch('/api/warehouse/shipping', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
+                        body: JSON.stringify({ productId: parseInt(productId), quantity })
+                    });
+                    let data = await resp.json();
+                    if (resp.ok && data.success) {
+                        showToast(data.message, 'success');
+                        document.getElementById('shippingQuantity').value = '';
+                        await loadAllData();
+                    } else {
+                        showToast(data.message || 'Ошибка', 'error');
+                    }
+                } catch(e) { showToast('Ошибка', 'error'); }
+            }
+
+            function showTab(tabName) {
+                document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.getElementById(tabName + 'Panel').classList.add('active');
+                event.target.classList.add('active');
+            }
+
+            if (token && localStorage.getItem('user')) {
+                currentUser = JSON.parse(localStorage.getItem('user'));
+                document.getElementById('loginContainer').style.display = 'none';
+                document.getElementById('appContainer').style.display = 'block';
+                document.getElementById('currentUserName').innerHTML = currentUser.fullName || currentUser.username;
+                loadAllData();
+            }
+    </script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\warehouseapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\warehouseapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\warehouseapp.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\warehouseapp.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\controllers\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\controllers\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|c:\\users\\user\\desktop\\\u043E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\warehouseapp\\warehouseapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5251E81-C2A4-5D49-32F7-A3C0771ECA5C}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Program.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Program.cs",
+              "RelativeToolTip": "WarehouseApp\\Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAiwFYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:08:43.624Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "WarehouseApp\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "WarehouseApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T14:12:44.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WarehouseApp.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\WarehouseApp.csproj",
+              "RelativeDocumentMoniker": "WarehouseApp\\WarehouseApp.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\WarehouseApp.csproj",
+              "RelativeToolTip": "WarehouseApp\\WarehouseApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-27T14:31:32.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WarehouseApp.http",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\WarehouseApp.http",
+              "RelativeDocumentMoniker": "WarehouseApp\\WarehouseApp.http",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\WarehouseApp.http",
+              "RelativeToolTip": "WarehouseApp\\WarehouseApp.http",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA6wAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-27T14:40:12.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WarehouseController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Controllers\\WarehouseController.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Controllers\\WarehouseController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Controllers\\WarehouseController.cs",
+              "RelativeToolTip": "WarehouseApp\\Controllers\\WarehouseController.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAiwAIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:09:49.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WarehouseApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\appsettings.Development.json",
+              "RelativeToolTip": "WarehouseApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T14:08:13.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\appsettings.json",
+              "RelativeDocumentMoniker": "WarehouseApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\appsettings.json",
+              "RelativeToolTip": "WarehouseApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T14:08:06.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WarehouseApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:07:33.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Models\\User.cs",
+              "RelativeToolTip": "WarehouseApp\\Models\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:05:34.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Models\\Transaction.cs",
+              "RelativeToolTip": "WarehouseApp\\Models\\Transaction.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:05:15.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041E\u0442\u0447\u0435\u0442 \u043F\u0440\u044F\u043C \u0449\u0430\\WarehouseApp\\WarehouseApp\\Models\\Product.cs",
+              "RelativeToolTip": "WarehouseApp\\Models\\Product.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA2wEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:04:48.895Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Отключаем стандартные папки сборки .NET
+bin/
+obj/
+.vs/
+*.user
+WarehouseApp.csproj.user
